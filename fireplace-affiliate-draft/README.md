@@ -1,4 +1,4 @@
-# Fireplace affiliate site (draft)
+# Gas Fireplace Guide (draft)
 
 Open `preview.html` to see all five pages. Nothing here is live.
 
@@ -9,7 +9,7 @@ Open `preview.html` to see all five pages. Nothing here is live.
 4. Set the first page as the homepage under Settings > Reading.
 
 ## Before launch
-- Pick the final site name.
+- Set the WordPress site title to **Gas Fireplace Guide** under Settings > General.
 - Join each store's referral program and replace the store addresses in `04-where-to-shop.html`. They are ordinary links now and earn nothing.
 - Check that each store link opens the right page.
 - Add a privacy policy and a contact address.

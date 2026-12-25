@@ -1,7 +1,7 @@
 """Builds WordPress block pages and one preview.html from the text below."""
 import html, re, pathlib
 OUT = pathlib.Path(__file__).parent
-SITE = "Gas Fireplace Guide"  # working name
+SITE = "Gas Fireplace Guide"
 
 # Swap each address for your own referral link after you join the program.
 SHOPS = {
