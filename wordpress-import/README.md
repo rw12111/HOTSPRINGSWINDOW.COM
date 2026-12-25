@@ -10,6 +10,7 @@ Use a brand new WordPress site. Do not load these into Hot Springs Window, Appar
 5. Choose the file for that site, upload it and assign the pages to your own user.
 6. Under **Pages**, replace every `[FILL IN: ...]`, then check and publish the pages you want.
 7. Under **Settings > Reading**, choose a static page and pick the home page.
+8. Delete the "Sample Page" that WordPress adds by itself. It is public from the start.
 
 WordPress makes its own Privacy Policy draft. Edit that one to match how the site really works.
 
