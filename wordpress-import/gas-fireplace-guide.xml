@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel><title>Gas Fireplace Guide</title><link>https://example.com</link><description></description><language>en-US</language><wp:wxr_version>1.2</wp:wxr_version><wp:base_site_url>https://example.com</wp:base_site_url><wp:base_blog_url>https://example.com</wp:base_blog_url>
+<item><title>Choose a gas fireplace that fits your room</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Start with how the fireplace will vent, then work out how much heat the room needs. Those two answers rule out most of the wrong models before you compare looks.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/vent-types/">Compare vent types</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">1. Pick a vent type</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Direct vent, B-vent and vent-free models have different wall, roof and room requirements. <a href="/vent-types/">See how they compare</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">2. Work out the heat</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A model that is too large can make a small room uncomfortable. <a href="/what-size/">Estimate the size you need</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">3. Compare stores</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Look at the full cost, including venting parts and freight delivery. <a href="/where-to-shop/">See stores and what to ask them</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>Some links on this site are referral links. If you buy through one, we may earn a commission at no extra cost to you.</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9001</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>home</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>1</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Direct vent, B-vent or vent-free?</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>The vent type decides where a gas fireplace can go and how it uses the air in your home.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Type</th><th>Where the exhaust goes</th><th>Air for the flame</th><th>Good to know</th></tr></thead><tbody><tr><td>Direct vent</td><td>Outside, through a wall or roof</td><td>Drawn from outside</td><td>Sealed glass front. Often the most flexible choice for a new install.</td></tr><tr><td>B-vent</td><td>Outside, through the roof</td><td>Drawn from the room</td><td>Needs a vertical vent. More room heat is lost up the vent.</td></tr><tr><td>Vent-free</td><td>Stays in the room</td><td>Drawn from the room</td><td>No vent pipe, but adds moisture and combustion byproducts to the air. Not allowed everywhere.</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Before you choose vent-free</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>California does not allow vent-free gas heaters in homes, and some other states and cities limit them. Rules can also be stricter for bedrooms and bathrooms. Ask your local building department before you order.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Already have a wood fireplace?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>A gas insert is made to fit inside an existing fireplace. Measure the opening’s width at the front and back, its height and its depth. Have the chimney inspected before you buy.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/what-size/">Find the right size</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9002</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>vent-types</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>2</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>What size gas fireplace do you need?</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Heat output is measured in BTU per hour. A common starting point is 20 to 30 BTU per hour for each square foot. Cold climates, high ceilings and poor insulation push the number up.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Room size</th><th>Rough starting range</th></tr></thead><tbody><tr><td>200 sq ft</td><td>4,000 to 6,000 BTU/hr</td></tr><tr><td>400 sq ft</td><td>8,000 to 12,000 BTU/hr</td></tr><tr><td>600 sq ft</td><td>12,000 to 18,000 BTU/hr</td></tr><tr><td>1,000 sq ft</td><td>20,000 to 30,000 BTU/hr</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>This is only an estimate. A heating contractor can calculate the heat loss for your actual room.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Read the right number</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Input is the gas the fireplace burns. Output is the heat it delivers. Compare output with output, and look for a model that can turn down low enough for mild days.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Check these before ordering</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Natural gas or propane, matched to your home’s supply</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Framing size and clearance to anything that can burn</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Vent route and the vent parts the maker requires</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Whether the ignition works in a power outage</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Who will install it and pull the permit</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/where-to-shop/">Compare stores</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9003</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>what-size</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>3</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Where to shop for a gas fireplace</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p><strong>Referral links:</strong> Some links on this site are referral links. If you buy through one, we may earn a commission at no extra cost to you.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>These online stores list gas fireplaces. We have not tested their products or service, and this is not a ranking.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Royal Fire Pits</h2>
+<!-- /wp:heading -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://royalfirepits.com/collections/gas-fireplaces" target="_blank" rel="sponsored nofollow noopener">See gas fireplaces at Royal Fire Pits</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Modern Blaze</h2>
+<!-- /wp:heading -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://modernblaze.com/collections/gas-fireplaces" target="_blank" rel="sponsored nofollow noopener">See gas fireplaces at Modern Blaze</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Woodland Direct</h2>
+<!-- /wp:heading -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.woodlanddirect.com/fireplace/gas-fireplaces/" target="_blank" rel="sponsored nofollow noopener">See gas fireplaces at Woodland Direct</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Ask the store before you pay</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Is this model in stock, and when will it ship?</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Are the vent kit, trim and remote included?</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Is delivery to the curb or inside the home?</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Who pays return freight, and is there a restocking fee?</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Does the warranty require a licensed installer?</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Leave the gas work to a professional</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Use a licensed gas installer, get the permit your area requires, and keep working carbon monoxide alarms in the home.</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9004</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>where-to-shop</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>4</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>About this site</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>This site explains the basics of choosing a gas fireplace. We do not sell, ship or install fireplaces. Orders, returns and warranties are handled by the store you buy from.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">How we make money</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Some links on this site are referral links. If you buy through one, we may earn a commission at no extra cost to you. A commission does not change the price you pay.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Safety</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Our guides are general information. Follow the manufacturer’s manual and local code, and ask a licensed professional about your home.</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9005</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>about</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>5</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Contact</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>[FILL IN: business name, contact email and mailing address]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: how soon you usually reply]</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9006</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>contact</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>6</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+</channel></rss>

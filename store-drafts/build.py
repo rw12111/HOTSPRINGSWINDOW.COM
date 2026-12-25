@@ -43,7 +43,7 @@ STORES = [
   ul("Look for frayed stitching and cracked buckles","Recheck the fit as a puppy grows","Take away toys that are breaking into pieces"),
   p("Ask your vet if your dog coughs, limps or gets sore skin when wearing a collar or harness.")]),
  about("A shop for everyday dog gear and easy-clean home basics.")]),
-("jewelry-store", "Jewelry store (name on hold)", "#3d4a63", [
+("wrenfield-jewelry", "Wrenfield Jewelry", "#3d4a63", [
  ("home", "Silver jewelry for everyday wear", [
   p("Simple necklaces, earrings, rings and bracelets, with the metal and measurements easy to find."),
   btn("Learn about silver", "/silver-guide/"),

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel><title>Muddy Paw Mercantile</title><link>https://example.com</link><description></description><language>en-US</language><wp:wxr_version>1.2</wp:wxr_version><wp:base_site_url>https://example.com</wp:base_site_url><wp:base_blog_url>https://example.com</wp:base_blog_url>
+<item><title>Gear for walks, mud and everything after</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Collars, leads, towels and home basics for dogs that like to be outside.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/fit-guide/">Find the right fit</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Out on a walk</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Start with a collar or harness that fits, then match the lead to your dog’s size and strength.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Back at the door</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Keep a towel, a paw brush and a washable mat where you come in.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The shop is not open yet, and no orders are being taken.</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9001</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>home</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>1</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Measure your dog for a collar or harness</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Use a soft tape measure while your dog is standing. Go by the maker’s size chart, since sizes vary between brands.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table><thead><tr><th>Item</th><th>Where to measure</th><th>Check the fit</th></tr></thead><tbody><tr><td>Collar</td><td>Around the neck, where the collar sits</td><td>Two fingers should fit underneath</td></tr><tr><td>Harness</td><td>Around the widest part of the chest</td><td>Snug, without rubbing behind the front legs</td></tr><tr><td>Coat</td><td>From the base of the neck to the base of the tail</td><td>Legs and tail can move freely</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Between two sizes?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Compare the adjustment range of both sizes. Choose the one that puts your dog’s measurement near the middle.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Check gear often</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list -->
+<ul class="wp-block-list"><!-- wp:list-item -->
+<li>Look for frayed stitching and cracked buckles</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Recheck the fit as a puppy grows</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li>Take away toys that are breaking into pieces</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:paragraph -->
+<p>Ask your vet if your dog coughs, limps or gets sore skin when wearing a collar or harness.</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9002</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>fit-guide</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>2</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>About the shop</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>A shop for everyday dog gear and easy-clean home basics.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>The shop is not open yet, and no orders are being taken.</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9003</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>about</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>3</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Contact</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>[FILL IN: business name, contact email and mailing address]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: how soon you usually reply]</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9004</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>contact</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>4</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Shipping</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading">Where we ship</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: countries or states]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Cost and timing</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: shipping cost, packing time and delivery time, confirmed with the supplier]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Lost or damaged orders</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: who to contact, what to send and what you will do]</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9005</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>shipping</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>5</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+<item><title>Returns</title><dc:creator>draft</dc:creator><content:encoded><![CDATA[<!-- wp:heading -->
+<h2 class="wp-block-heading">Return window</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: number of days, counted from delivery]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Condition and exceptions</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: condition required and any items that cannot be returned]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Return postage and refunds</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: who pays return postage and how long refunds take]</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">Wrong or faulty items</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>[FILL IN: how you put these right]</p>
+<!-- /wp:paragraph -->]]></content:encoded><excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>9006</wp:post_id><wp:post_date>2026-12-25 12:00:00</wp:post_date><wp:comment_status>closed</wp:comment_status><wp:ping_status>closed</wp:ping_status><wp:post_name>returns</wp:post_name><wp:status>draft</wp:status><wp:post_parent>0</wp:post_parent><wp:menu_order>6</wp:menu_order><wp:post_type>page</wp:post_type><wp:post_password></wp:post_password><wp:is_sticky>0</wp:is_sticky></item>
+</channel></rss>
