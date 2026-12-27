@@ -1,9 +1,28 @@
 """Builds WordPress pages and one preview.html for the store drafts."""
-import pathlib, re, sys
+import html, pathlib, re
 OUT = pathlib.Path(__file__).resolve().parent
-sys.dont_write_bytecode = True
-sys.path.insert(0, str(OUT.parent / "fireplace-affiliate-draft"))
-from build import h, p, ul, table, btn, css
+def h(t): return f'<!-- wp:heading -->\n<h2 class="wp-block-heading">{t}</h2>\n<!-- /wp:heading -->'
+def p(t): return f'<!-- wp:paragraph -->\n<p>{t}</p>\n<!-- /wp:paragraph -->'
+def ul(*items):
+    li = "".join(f"<!-- wp:list-item -->\n<li>{i}</li>\n<!-- /wp:list-item -->" for i in items)
+    return f'<!-- wp:list -->\n<ul class="wp-block-list">{li}</ul>\n<!-- /wp:list -->'
+def btn(text, url, shop=False):
+    rel = ' target="_blank" rel="sponsored nofollow noopener"' if shop else ""
+    return ('<!-- wp:buttons -->\n<div class="wp-block-buttons"><!-- wp:button -->\n<div class="wp-block-button">'
+            f'<a class="wp-block-button__link wp-element-button" href="{html.escape(url)}"{rel}>{text}</a></div>\n<!-- /wp:button --></div>\n<!-- /wp:buttons -->')
+def table(rows):
+    head, *body = rows
+    t = "<thead><tr>" + "".join(f"<th>{c}</th>" for c in head) + "</tr></thead><tbody>"
+    t += "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in body) + "</tbody>"
+    return f'<!-- wp:table -->\n<figure class="wp-block-table"><table>{t}</table></figure>\n<!-- /wp:table -->'
+
+css = """*{box-sizing:border-box}body{margin:0;font:18px/1.6 Georgia,serif;color:#26221f;background:#fff}
+.d{background:#ffe9b8;padding:8px 20px;font:15px/1.4 system-ui,sans-serif}header{background:#26221f;color:#fff;padding:18px 20px;font-family:system-ui,sans-serif}
+header b{font-size:21px;display:block}nav{display:flex;flex-wrap:wrap;gap:0 20px}nav a{color:#fff;padding:9px 0}
+main{max-width:760px;margin:auto;padding:0 20px 60px}section{padding:44px 0;border-bottom:1px solid #d9d2ca}
+h1{font-size:clamp(30px,6vw,44px);line-height:1.12;margin:0 0 16px;text-wrap:balance}h2{font-size:24px;line-height:1.25;margin:32px 0 8px}
+a{color:#9a3412}.wp-block-button__link{display:inline-block;background:#9a3412;color:#fff;padding:12px 20px;border-radius:6px;text-decoration:none;font:600 16px system-ui,sans-serif;margin:8px 0}
+figure{margin:20px 0;overflow-x:auto}table{border-collapse:collapse;width:100%;font:16px/1.45 system-ui,sans-serif}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #d9d2ca;min-width:120px}"""
 
 CLOSED = "The shop is not open yet, and no orders are being taken."
 def about(what):
