@@ -9,6 +9,7 @@ Open `preview.html` to see all five pages. Nothing here is live.
 4. Set the first page as the homepage under Settings > Reading.
 
 ## Before launch
+- Install the feedback button from `../feedback-button` and send a test report.
 - Set the WordPress site title to **Gas Fireplace Guide** under Settings > General.
 - Join each store's referral program and replace the store addresses in `04-where-to-shop.html`. They are ordinary links now and earn nothing.
 - Check that each store link opens the right page.
