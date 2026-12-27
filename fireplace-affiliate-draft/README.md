@@ -11,7 +11,7 @@ Open `preview.html` to see all twelve pages. Nothing here is live.
 ## Before launch
 - Install the feedback button from `../feedback-button` and send a test report.
 - Set the WordPress site title to **Gas Fireplace Guide** under Settings > General.
-- Join each store's referral program and replace the store addresses in `04-where-to-shop.html`. They are ordinary links now and earn nothing.
+- Join each store's referral program using the answers in `applications.md`, then replace the store addresses in `04-where-to-shop.html`. They are ordinary links now and earn nothing.
 - Check that each store link opens the right page.
 - Install the feedback button before publishing. The contact and privacy pages rely on it.
 - Read the privacy policy and change it if you add analytics, ads or a newsletter. It is a plain starting draft, not legal advice.
